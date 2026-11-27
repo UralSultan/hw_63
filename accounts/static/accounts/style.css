@@ -359,6 +359,7 @@ button {
 
 .profile-posts {
     max-width: 935px;
+
     margin: 30px auto 0;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -383,4 +384,29 @@ button {
 /* "Публикаций пока нет" — на всю ширину сетки, а не в одной колонке */
 .profile-posts .profile-empty {
     grid-column: 1 / -1;
+}
+ .icon-button {
+            width: auto;
+            margin: 0;
+            padding: 0;
+            border: none;
+            background: transparent;
+            color: #262626;
+            cursor: pointer;
+        }
+
+  .post-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+.like-button {
+    font-size: 28px;
+    line-height: 1;
+}
+
+.like-button.liked {
+    color: #ed4956;
 }

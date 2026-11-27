@@ -9,6 +9,8 @@ class Post(models.Model):
     likes_count = models.PositiveIntegerField(default=0, verbose_name='Количество лайков')
     comments_count = models.PositiveIntegerField(default=0, verbose_name='Количество комментариев')
     created_at = models.DateTimeField(auto_now_add=True, verbose_name='Дата создания')
+    liked_users = models.ManyToManyField(settings.AUTH_USER_MODEL, related_name='liked_posts', blank=True,
+                                         verbose_name='Лайкнули')
 
     class Meta:
         verbose_name = 'Публикация'
