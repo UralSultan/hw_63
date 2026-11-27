@@ -1,18 +1,75 @@
+/* Общие стили (base.html) */
+
 body {
     margin: 0;
     background: #fafafa;
     font-family: Arial, sans-serif;
 }
 
+.navbar {
+    background: white;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.navbar-inner {
+    max-width: 935px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #262626;
+    text-decoration: none;
+    font-size: 28px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.nav-links a {
+    margin-left: 16px;
+    color: #262626;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links span {
+    color: #555;
+    font-size: 14px;
+}
+
+.logout-form {
+    margin: 0;
+}
+
+/* Кнопка «Выйти» выглядит как ссылка навбара, а не как большая синяя кнопка */
+.logout-form button {
+    width: auto;
+    margin: 0 0 0 16px;
+    padding: 0;
+    background: none;
+    color: #262626;
+    font-size: 14px;
+    font-weight: normal;
+    font-family: inherit;
+}
+
 .page {
-    min-height: 100vh;
+    min-height: calc(100vh - 58px);
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: 24px 16px;
 }
 
-.register-box,
-.login-box {
+.box {
     width: 350px;
     background: white;
     border: 1px solid #dbdbdb;
@@ -24,18 +81,6 @@ h1 {
     margin: 0 0 24px;
     font-size: 36px;
     font-family: Georgia, serif;
-}
-
-.form-row {
-    margin-bottom: 10px;
-    text-align: left;
-}
-
-label {
-    display: block;
-    margin-bottom: 4px;
-    font-size: 13px;
-    color: #555;
 }
 
 input,
@@ -51,7 +96,7 @@ select {
 
 button {
     width: 100%;
-    margin-top: 12px;
+    margin-top: 8px;
     padding: 9px;
     border: none;
     border-radius: 8px;
@@ -61,12 +106,24 @@ button {
     cursor: pointer;
 }
 
+.link {
+    display: block;
+    margin-top: 18px;
+    color: #0095f6;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.error,
+.errorlist {
+    color: #ed4956;
+    font-size: 13px;
+}
+
 .errorlist {
     margin: 4px 0 0;
     padding: 0;
     list-style: none;
-    color: #ed4956;
-    font-size: 12px;
 }
 
 .message {
@@ -75,25 +132,22 @@ button {
     font-size: 14px;
 }
 
+/* Страница регистрации */
+
+.form-row {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.form-row label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+    color: #555;
+}
+
 /* Страница входа */
 
-.login-box input {
+.login-form input {
     margin-bottom: 8px;
-}
-
-.login-box button {
-    margin-top: 8px;
-}
-
-.error {
-    color: #ed4956;
-    font-size: 14px;
-}
-
-.link {
-    display: block;
-    margin-top: 18px;
-    color: #0095f6;
-    text-decoration: none;
-    font-size: 14px;
 }

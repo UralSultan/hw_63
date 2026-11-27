@@ -30,6 +30,10 @@ def login_view(request):
         user = authenticate(request, username=username, password=password)
         if user is not None:
             login(request, user)
-            return redirect('accounts:register')
+            return redirect('accounts:index')
         context['error'] = 'Неверный логин/email или пароль.'
     return render(request, 'accounts/login.html', context)
+
+
+def index_view(request):
+    return render(request, 'accounts/index.html')
