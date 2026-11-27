@@ -11,7 +11,8 @@ body {
     justify-content: center;
 }
 
-.register-box {
+.register-box,
+.login-box {
     width: 350px;
     background: white;
     border: 1px solid #dbdbdb;
@@ -71,5 +72,28 @@ button {
 .message {
     margin-bottom: 12px;
     color: #168a35;
+    font-size: 14px;
+}
+
+/* Страница входа */
+
+.login-box input {
+    margin-bottom: 8px;
+}
+
+.login-box button {
+    margin-top: 8px;
+}
+
+.error {
+    color: #ed4956;
+    font-size: 14px;
+}
+
+.link {
+    display: block;
+    margin-top: 18px;
+    color: #0095f6;
+    text-decoration: none;
     font-size: 14px;
 }
