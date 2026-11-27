@@ -1,9 +1,11 @@
 from django.contrib import messages
 from django.shortcuts import redirect, render
-from .forms import RegisterForm
+from .forms import RegisterForm, ProfileEditForm
 from .models import User
-from django.contrib.auth import authenticate, login
+from django.contrib.auth import authenticate, login, update_session_auth_hash
 from django.contrib.auth.decorators import login_required
+from posts.models import Post
+from django.contrib.auth.forms import PasswordChangeForm
 
 
 def register_view(request):
@@ -37,9 +39,38 @@ def login_view(request):
 
 
 def index_view(request):
-    return render(request, 'accounts/index.html')
+    posts = Post.objects.all()
+    return render(request, 'accounts/index.html', {'posts': posts})
 
 
 @login_required(login_url='accounts:login')
 def profile_view(request):
-    return render(request, 'accounts/profile.html')
+    posts = request.user.posts.all()
+    return render(request, 'accounts/profile.html', {'posts': posts})
+
+
+@login_required(login_url='accounts:login')
+def profile_edit_view(request):
+    profile_form = ProfileEditForm(instance=request.user)
+    password_form = PasswordChangeForm(request.user)
+
+    if request.method == 'POST':
+        if 'profile_submit' in request.POST:
+            profile_form = ProfileEditForm(request.POST, request.FILES, instance=request.user)
+            if profile_form.is_valid():
+                profile_form.save()
+                messages.success(request, 'Профиль обновлен.')
+                return redirect('accounts:profile')
+
+        if 'password_submit' in request.POST:
+            password_form = PasswordChangeForm(request.user, request.POST)
+            if password_form.is_valid():
+                user = password_form.save()
+                update_session_auth_hash(request, user)
+                messages.success(request, 'Пароль изменен.')
+                return redirect('accounts:profile')
+
+    return render(request, 'accounts/profile_edit.html', {
+        'profile_form': profile_form,
+        'password_form': password_form,
+    })

@@ -21,6 +21,8 @@ body {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
     color: #262626;
     text-decoration: none;
     font-size: 28px;
@@ -33,11 +35,14 @@ body {
     color: #262626;
     text-decoration: none;
     font-size: 14px;
+    display: flex;
+    align-items: center;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
+    gap: 20px;
 }
 
 .nav-links span {
@@ -51,6 +56,8 @@ body {
 
 /* Кнопка «Выйти» выглядит как ссылка навбара, а не как большая синяя кнопка */
 .logout-form button {
+    display: flex;
+    align-items: center;
     width: auto;
     margin: 0 0 0 16px;
     padding: 0;
@@ -205,4 +212,87 @@ button {
     padding: 50px 0;
     text-align: center;
     color: #777;
+}
+
+.post-list {
+    max-width: 470px;
+    margin: 0 auto;
+}
+
+.post-card {
+    margin-bottom: 24px;
+    background: white;
+    border: 1px solid #dbdbdb;
+}
+
+.post-author {
+    padding: 12px;
+    font-weight: bold;
+}
+
+.post-image {
+    width: 100%;
+    display: block;
+}
+
+.post-body {
+    padding: 12px;
+}
+
+.post-description {
+    margin: 8px 0;
+}
+
+.form-row {
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.form-section {
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.profile-top {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.profile-top .profile-name {
+    margin: 0;
+}
+
+.edit-profile-link {
+    padding: 7px 12px;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    color: #262626;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.logo-image {
+    height: 38px;
+    display: block;
+}
+
+.nav-icon {
+    width: 26px;
+    height: 26px;
+    display: block;
+}
+
+.logout-icon {
+    width: 27px;
+    height: 27px;
 }
