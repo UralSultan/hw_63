@@ -1,5 +1,14 @@
 from django.urls import path
-from .views import register_view, login_view, index_view, profile_view, profile_edit_view
+from .views import (
+    index_view,
+    login_view,
+    profile_edit_view,
+    profile_view,
+    register_view,
+    user_posts_view,
+    user_profile_view,
+    user_search_view,
+)
 from django.contrib.auth.views import LogoutView
 
 app_name = 'accounts'
@@ -11,4 +20,7 @@ urlpatterns = [
     path('', index_view, name='index'),
     path('profile/', profile_view, name='profile'),
     path('profile/edit/', profile_edit_view, name='profile_edit'),
+    path('users/search/', user_search_view, name='user_search'),
+    path('users/<str:username>/', user_profile_view, name='user_profile'),
+    path('users/<str:username>/posts/', user_posts_view, name='user_posts'),
 ]
