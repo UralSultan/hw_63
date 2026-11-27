@@ -328,3 +328,59 @@ button {
     border-radius: 50%;
     object-fit: cover;
 }
+
+/* width и margin сбрасывают общий стиль button (width: 100%) */
+.follow-button {
+    width: auto;
+    margin: 0;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: #0095f6;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.unfollow-button {
+    width: auto;
+    margin: 0;
+    padding: 8px 14px;
+    border: 1px solid #dbdbdb;
+    border-radius: 8px;
+    background: white;
+    color: #262626;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.profile-top form {
+    margin: 0;
+}
+
+.profile-posts {
+    max-width: 935px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+}
+
+.profile-posts .post-card {
+    margin: 0;
+    border: none;
+}
+
+.profile-posts .post-author,
+.profile-posts .post-body {
+    display: none;
+}
+
+.profile-posts .post-image {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* "Публикаций пока нет" — на всю ширину сетки, а не в одной колонке */
+.profile-posts .profile-empty {
+    grid-column: 1 / -1;
+}
