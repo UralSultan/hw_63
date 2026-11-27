@@ -29,9 +29,9 @@
             </div>
 
             <div class="profile-stats">
-                <span><strong>{{ profile_user.posts_count }}</strong> публикаций</span>
-                <span><strong>{{ profile_user.followers_count }}</strong> подписчиков</span>
-                <span><strong>{{ profile_user.following_count }}</strong> подписок</span>
+                <span><strong>{{ profile_user.posts.count }}</strong> публикаций</span>
+                <span><strong>{{ profile_user.followers.count }}</strong> подписчиков</span>
+                <span><strong>{{ profile_user.following.count }}</strong> подписок</span>
             </div>
 
             {% if profile_user.first_name %}

@@ -29,6 +29,12 @@ class User(AbstractUser):
         verbose_name='Подписки',
     )
 
+    def update_counters(self):
+        """Пересчитывает счётчики по реальным данным, чтобы они не расходились с базой."""
+        self.posts_count = self.posts.count()
+        self.following_count = self.following.count()
+        self.followers_count = self.followers.count()
+        self.save(update_fields=['posts_count', 'following_count', 'followers_count'])
 
     def __str__(self):
         return self.username

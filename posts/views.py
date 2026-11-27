@@ -16,8 +16,7 @@ def post_create_view(request):
             post.comments_count = 0
             post.save()
 
-            request.user.posts_count += 1
-            request.user.save()
+            request.user.update_counters()
 
             return redirect('accounts:profile')
     else:

@@ -1,0 +1,84 @@
+[
+{
+  "model": "accounts.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$1bwXqL4UjQ0yjnn810aG7f$xwzvIgIwICpR5qp65U12luZ7IPMKhz/FFt1C3V6EyMQ=",
+    "last_login": "2026-11-27T03:15:16.649Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-27T03:14:55.371Z",
+    "email": "admin@mail.ru",
+    "avatar": "",
+    "bio": "",
+    "phone": "",
+    "gender": "",
+    "posts_count": 0,
+    "following_count": 0,
+    "followers_count": 0,
+    "groups": [],
+    "user_permissions": [],
+    "following": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$8ZA9DuhfgxIAQcNfh71pd5$rheM3ipMGx3OOsgZRw9PzpTqTeZvFa/75535l4tOsy0=",
+    "last_login": "2026-11-27T05:28:51.639Z",
+    "is_superuser": false,
+    "username": "sultan",
+    "first_name": "Султан",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-27T03:24:16.462Z",
+    "email": "sultan@gmail.com",
+    "avatar": "avatars/Снимок_экрана_2026-08-13_130729.png",
+    "bio": "Парень, 29 лет",
+    "phone": "+966999999",
+    "gender": "female",
+    "posts_count": 1,
+    "following_count": 1,
+    "followers_count": 1,
+    "groups": [],
+    "user_permissions": [],
+    "following": [
+      3
+    ]
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$z0dQAaCFSDRZBcSG0K0irW$nmBQewPa8eNmqXW2UV+nRGlb2yR1ybObAv0mc5pzHp8=",
+    "last_login": "2026-11-27T04:00:32.181Z",
+    "is_superuser": false,
+    "username": "sultan2",
+    "first_name": "sultan",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-27T04:00:16.732Z",
+    "email": "sultan2@mail.com",
+    "avatar": "avatars/Снимок_экрана_2026-08-13_164253.png",
+    "bio": "bio",
+    "phone": "+996555444556",
+    "gender": "male",
+    "posts_count": 2,
+    "following_count": 1,
+    "followers_count": 1,
+    "groups": [],
+    "user_permissions": [],
+    "following": [
+      2
+    ]
+  }
+}
+]

@@ -1,0 +1,49 @@
+[
+{
+  "model": "posts.post",
+  "pk": 1,
+  "fields": {
+    "author": 3,
+    "image": "posts/Снимок_экрана_2026-08-13_130951.png",
+    "description": "my new garmmin wathces",
+    "likes_count": 2,
+    "comments_count": 0,
+    "created_at": "2026-11-27T04:44:01.860Z",
+    "liked_users": [
+      2,
+      3
+    ]
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 2,
+  "fields": {
+    "author": 3,
+    "image": "posts/Снимок_экрана_2026-08-13_164253.png",
+    "description": "fantasy",
+    "likes_count": 2,
+    "comments_count": 1,
+    "created_at": "2026-11-27T04:46:23.326Z",
+    "liked_users": [
+      2,
+      3
+    ]
+  }
+},
+{
+  "model": "posts.post",
+  "pk": 3,
+  "fields": {
+    "author": 2,
+    "image": "posts/Снимок_экрана_2026-09-14_124104.png",
+    "description": "timb",
+    "likes_count": 1,
+    "comments_count": 1,
+    "created_at": "2026-11-27T05:29:20.834Z",
+    "liked_users": [
+      2
+    ]
+  }
+}
+]
