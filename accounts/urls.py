@@ -1,5 +1,5 @@
 from django.urls import path
-from .views import register_view, login_view, index_view
+from .views import register_view, login_view, index_view, profile_view
 from django.contrib.auth.views import LogoutView
 
 app_name = 'accounts'
@@ -9,4 +9,5 @@ urlpatterns = [
     path('login/', login_view, name='login'),
     path('logout/', LogoutView.as_view(), name='logout'),
     path('', index_view, name='index'),
+    path('profile/', profile_view, name='profile'),
 ]

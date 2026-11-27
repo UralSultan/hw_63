@@ -3,6 +3,7 @@ from django.shortcuts import redirect, render
 from .forms import RegisterForm
 from .models import User
 from django.contrib.auth import authenticate, login
+from django.contrib.auth.decorators import login_required
 
 
 def register_view(request):
@@ -37,3 +38,8 @@ def login_view(request):
 
 def index_view(request):
     return render(request, 'accounts/index.html')
+
+
+@login_required(login_url='accounts:login')
+def profile_view(request):
+    return render(request, 'accounts/profile.html')
